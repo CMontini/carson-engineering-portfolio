@@ -34,11 +34,11 @@ export default function Projects() {
             <p className="eyebrow">Engineering Work</p>
             <h1>Mechanical and electromechanical development</h1>
             <p>
-              Four case studies spanning Formula SAE battery and high-voltage hardware, autonomous robotics, and ongoing fuselage development for SAE Aero Design Regular Class.
+              Case studies spanning Formula SAE, robotics, SAE Aero, motor control, and instrumentation.
             </p>
           </div>
           <div className="archive-summary" aria-label="Engineering archive summary">
-            <div><strong>{String(featuredProjects.length).padStart(2, "0")}</strong><span>Major case studies</span></div>
+            <div><strong>{String(featuredProjects.length).padStart(2, "0")}</strong><span>Featured case studies</span></div>
             <div><strong>Ground + Air</strong><span>Primary systems</span></div>
             <div><strong>CAD → Build</strong><span>Design through fabrication</span></div>
           </div>
@@ -82,6 +82,10 @@ export default function Projects() {
                 </Link>
               );
             })}
+          </div>
+          <div className="constraint-grid" style={{marginTop: "3rem"}}>
+            <Link to="/projects/data-acquisition"><article><span>SAE AERO · INSTRUMENTATION</span><h3>Data acquisition</h3><p>Independently developed data acquisition for aircraft engineering and testing.</p><span>VIEW PROJECT ↗</span></article></Link>
+            <Link to="/projects/autotune-x"><article><span>VIBE DYNAMICS · LABVIEW</span><h3>AutoTune X / VibeGuard</h3><p>Motor control, sensor measurements, and condition monitoring.</p><span>VIEW PROJECT ↗</span></article></Link>
           </div>
         </section>
       </main>

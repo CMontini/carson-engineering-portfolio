@@ -16,8 +16,8 @@ const workstreams = [
   },
   {
     number: "03", title: "Internal structure", status: "Structural trade studies",
-    body: "Evaluating balsa formers, bulkheads, longitudinal members, and cross-bracing as an integrated fuselage structure. The work compares member spacing, material choices, and local reinforcement against weight, assembly effort, and the need to keep the payload path accessible.",
-    detail: "Former spacing · bracing layouts · balsa sizing · metal-member concepts",
+    body: "Developing a lightweight fuselage structure using 1/4-inch balsa formers spaced approximately 3 inches apart, with full-length 6061-T6 aluminum reinforcement plates and square aluminum tubes for wing and landing-gear interfaces. The design balances structural support, assembly, and payload access.",
+    detail: "1/4 in balsa formers · 6061-T6 plates · aluminum mounting tubes",
   },
   {
     number: "04", title: "Aerodynamic analysis", status: "CFD setup & iteration",
