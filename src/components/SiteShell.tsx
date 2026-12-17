@@ -19,6 +19,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
         <NavLink to="/projects">01 / WORK</NavLink>
         <NavLink to="/personal-projects">02 / PERSONAL</NavLink>
         <Link to="/#about">03 / APPROACH</Link>
+        <NavLink to="/certifications">04 / CERTIFICATIONS</NavLink>
         <a href="/Carson-Montini-Engineering-Resume.pdf" target="_blank" rel="noreferrer">RÉSUMÉ ↗</a>
         <a className="fj-contact" href="mailto:montini.carson@gmail.com">LET’S TALK <span aria-hidden="true">↗</span></a>
       </nav>
