@@ -40,11 +40,11 @@ const projects = [{
 }, {
   id: '05',
   name: 'AEROSPACE DATA ACQUISITION',
-  category: 'Aerospace / Propulsion testing',
+  category: 'Aerospace / Data acquisition',
   year: '2026',
-  description: 'Turning propulsion measurements into design evidence.',
-  body: 'SAE Aero propulsion testing connects motor and propeller measurements with aircraft design decisions. The team’s instrumented bench was designed to record thrust, current, voltage, and rotational speed.',
-  scope: ['Propulsion test instrumentation', 'Measurement and data acquisition', 'Team-based engineering'],
+  description: 'Turning aircraft measurements into design evidence.',
+  body: 'As sole developer, I created the SAE Aero data acquisition project to support aircraft engineering and testing.',
+  scope: ['Sole developer', 'Measurement and data acquisition', 'Aircraft test support'],
   href: '/projects/data-acquisition'
 }, {
   id: '06',
