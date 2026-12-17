@@ -84,7 +84,7 @@ export default function Projects() {
             })}
           </div>
           <div className="constraint-grid" style={{marginTop: "3rem"}}>
-            <Link to="/projects/data-acquisition"><article><span>SAE AERO · PROPULSION</span><h3>Data acquisition</h3><p>Instrumentation and measurement for the team’s electric propulsion bench.</p><span>VIEW PROJECT ↗</span></article></Link>
+            <Link to="/projects/data-acquisition"><article><span>SAE AERO · INSTRUMENTATION</span><h3>Data acquisition</h3><p>Independently developed data acquisition for aircraft engineering and testing.</p><span>VIEW PROJECT ↗</span></article></Link>
             <Link to="/projects/autotune-x"><article><span>VIBE DYNAMICS · LABVIEW</span><h3>AutoTune X / VibeGuard</h3><p>Motor control, sensor measurements, and condition monitoring.</p><span>VIEW PROJECT ↗</span></article></Link>
           </div>
         </section>
