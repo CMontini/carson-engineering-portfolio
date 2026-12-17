@@ -1,0 +1,37 @@
+/* Project documentation and responsive refinements */
+.detail-hero{grid-template-columns:minmax(0,1fr) minmax(0,.85fr)}
+.detail-hero h1{overflow-wrap:anywhere}
+.detail-figure{min-width:0;margin:0;background:#fff;border:1px solid #d3d2c9;overflow:hidden}
+.detail-figure img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#f7f6f1}
+.detail-hero-figure img{max-height:500px}
+.detail-figure figcaption{padding:14px 16px;font-size:13px;line-height:1.55;color:#5d6056}
+.detail-figure figcaption a{text-decoration:underline;text-underline-offset:3px}
+.detail-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.detail-gallery .detail-figure{display:flex;flex-direction:column}
+.detail-gallery .detail-figure>a{display:block;margin:auto 0}
+.detail-gallery figcaption{margin-top:auto}
+.detail-sections{border-top:1px solid #c9c9bf}
+.detail-sections article{display:grid;grid-template-columns:minmax(110px,190px) minmax(0,1fr);gap:24px;padding:28px 0;border-bottom:1px solid #c9c9bf}
+.detail-sections article>span{font:11px/1.5 'IBM Plex Mono',monospace;color:#b34325}
+.detail-sections h3{margin:0 0 10px;font-size:24px;line-height:1.15}
+.detail-sections p{max-width:760px;margin:0;font-size:16px;line-height:1.75}
+@media(max-width:900px){.detail-hero{grid-template-columns:minmax(0,1fr)}.fj-nav nav{width:100%}}
+@media(max-width:650px){
+ .fj-nav{width:100%;margin:0;padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+ .fj-brand{min-width:0}.fj-brand>span:last-child{font-size:9px}.fj-menu{flex:none}
+ .fj-intro h1{font-size:clamp(49px,15.5vw,90px);overflow-wrap:normal}
+ .fj-project-title{min-width:0;align-items:flex-start}.fj-project-title strong{min-width:0;font-size:clamp(27px,8vw,40px);line-height:1;overflow-wrap:anywhere}
+ .fj-project-meta{overflow-wrap:anywhere}.fj-filters{width:100%}
+ .fj-dialog h2{font-size:clamp(38px,11vw,60px);line-height:1.02;overflow-wrap:anywhere}
+ .page-intro h1,.case-study-page .project-hero h1{font-size:clamp(2.5rem,10vw,4rem);line-height:1.03;overflow-wrap:anywhere}
+ .project-hero,.case-study-page .project-hero{padding-top:36px;gap:24px}
+ .page-intro,.pad-section,.project-hero{padding-left:18px;padding-right:18px}
+ .archive-summary{min-width:0;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:14px}
+ .archive-summary>div,.constraint-grid>article{min-width:0;overflow-wrap:anywhere}
+ .detail-gallery{grid-template-columns:minmax(0,1fr);gap:16px}
+ .detail-sections article{grid-template-columns:minmax(0,1fr);gap:8px;padding:23px 0}
+ .detail-sections h3{font-size:21px}.detail-sections p{font-size:15px}
+ .fact-row span{display:flex;flex-wrap:wrap;gap:4px 10px;line-height:1.5}.fact-row b{min-width:100px}
+ .fj-footer{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+}
+@media(max-width:360px){.fj-symbol{font-size:40px}.fj-brand{gap:8px}.fj-brand small{font-size:7px}.fj-menu{min-width:68px}.fj-intro h1{font-size:15vw}}

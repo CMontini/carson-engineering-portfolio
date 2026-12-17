@@ -5,6 +5,7 @@ import App from "./App";
 import "./styles.css";
 import "./field-journal.css";
 import "./editorial.css";
+import "./mobile-projects.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
