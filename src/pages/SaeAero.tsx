@@ -87,6 +87,22 @@ export default function SaeAero() {
             <article><span>03</span><h3>Correlate the analysis</h3><p>Check CFD sensitivity to mesh and setup, compare design iterations, and ultimately relate analysis to ground and flight testing.</p></article>
           </div>
         </section>
+        <section className="section pad-section case-section">
+          <SectionTitle eyebrow="Design details" title="Dimensions, fit, and load paths" text="The fall 2026 design is a working baseline; fit, structural margins, and final aircraft integration still require validation." />
+          <div className="constraint-grid">
+            <article><span>GEOMETRY</span><h3>109.3 in nominal length</h3><p>An 8 in nose, 65.3 in main body, and 36 in aft section give 109.3 in with flush joints. The team’s body-axis target was 120 in.</p></article>
+            <article><span>PAYLOAD FIT</span><h3>Six bottles, two loading paths</h3><p>Three bottles load from each end. A 5.0 in bore and approximate 4.7 in bottle diameter leave 0.15 in radial allowance before carrier walls and tolerances.</p></article>
+            <article><span>STRUCTURE</span><h3>Local support and load transfer</h3><p>Quarter-inch balsa formers at roughly 3 in pitch support the covering. Two 2 × 0.125 in aluminum plates run along the 65.3 in body; square tubes provide attachment interfaces.</p></article>
+            <article><span>LOAD CASES</span><h3>3 g limit / 4.5 g ultimate</h3><p>Using the team’s assumed 4 lbf per full bottle, the six-bottle payload contributes 72 lbf at 3 g and 108 lbf at 4.5 g. These applied loads are not a demonstrated strength margin.</p></article>
+          </div>
+        </section>
+        <section className="section pad-section soft-section case-section">
+          <SectionTitle eyebrow="Fuselage documentation" title="Inside the structure" text="CAD views from the project’s design materials." />
+          <div className="detail-gallery">
+            <figure className="detail-figure"><a href="/project-media/aero-structure.webp" target="_blank" rel="noreferrer"><img src="/project-media/aero-structure.webp" alt="Longitudinal fuselage CAD with balsa formers and structural members" loading="lazy" /></a><figcaption>Fuselage CAD showing the nose, repeated formers, and aft structure. <a href="/project-media/aero-structure.webp" target="_blank" rel="noreferrer">Open full image ↗</a></figcaption></figure>
+            <figure className="detail-figure"><a href="/project-media/aero-body.webp" target="_blank" rel="noreferrer"><img src="/project-media/aero-body.webp" alt="Fuselage central body CAD with formers and longitudinal supports" loading="lazy" /></a><figcaption>Central body layout and longitudinal reinforcement. <a href="/project-media/aero-body.webp" target="_blank" rel="noreferrer">Open full image ↗</a></figcaption></figure>
+          </div>
+        </section>
         <CaseStudyNavigation backTo="/projects" backLabel="All Engineering Work" previous={{ to: "/projects/ace", label: "ACE" }} />
       </main>
     </SiteShell>
