@@ -9,6 +9,7 @@ import SaeAero from "./pages/SaeAero";
 import PersonalProjects from "./pages/PersonalProjects";
 import Mission from "./pages/Mission";
 import RSX from "./pages/RSX";
+import Instrumentation from "./pages/Instrumentation";
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -33,6 +34,8 @@ export default function App() {
         <Route path="/projects/charger-5" element={<Charger5 />} />
         <Route path="/projects/ace" element={<Ace />} />
         <Route path="/projects/sae-aero" element={<SaeAero />} />
+        <Route path="/projects/data-acquisition" element={<Instrumentation kind="aero" />} />
+        <Route path="/projects/autotune-x" element={<Instrumentation kind="autotune" />} />
         <Route path="/personal-projects" element={<PersonalProjects />} />
         <Route path="/personal-projects/mission" element={<Mission />} />
         <Route path="/personal-projects/rsx" element={<RSX />} />
