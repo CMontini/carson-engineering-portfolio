@@ -10,6 +10,7 @@ import PersonalProjects from "./pages/PersonalProjects";
 import Mission from "./pages/Mission";
 import RSX from "./pages/RSX";
 import Instrumentation from "./pages/Instrumentation";
+import Certifications from "./pages/Certifications";
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -30,6 +31,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />} />
+        <Route path="/certifications" element={<Certifications />} />
         <Route path="/projects/charger-4" element={<Charger4 />} />
         <Route path="/projects/charger-5" element={<Charger5 />} />
         <Route path="/projects/ace" element={<Ace />} />
